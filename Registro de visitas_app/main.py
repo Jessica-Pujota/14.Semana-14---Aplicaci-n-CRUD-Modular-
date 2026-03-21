@@ -5,4 +5,3 @@ if __name__ == "__main__": # Inyección de dependencias: El servicio se pasa a l
     servicio = VisitaServicio()
     app = AppVisitas(servicio)
     app.mainloop()
-    

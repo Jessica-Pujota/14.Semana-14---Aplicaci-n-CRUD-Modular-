@@ -1,4 +1,4 @@
-class Visitante:
+class Visitantes:
     def __init__(self, cedula, nombre, motivo):
         self.cedula = cedula
         self.nombre = nombre
