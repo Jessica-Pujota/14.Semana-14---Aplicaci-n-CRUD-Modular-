@@ -1,11 +1,11 @@
-from modelos.visitantes import Visitante
+from modelos.visitantes import Visitantes
 
 class VisitaServicio:
     def __init__(self): # Lista privada para encapsular los datos
         self.__visitantes = []
 
     def registrar_visitante(self, cedula, nombre, motivo): 
-        nuevo_visitante = Visitante(cedula, nombre, motivo)
+        nuevo_visitante = Visitantes(cedula, nombre, motivo)
         self.__visitantes.append(nuevo_visitante)
         return True
 
